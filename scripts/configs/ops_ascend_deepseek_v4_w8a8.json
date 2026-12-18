@@ -58,6 +58,6 @@
   "transpose_batch_mat_mul": {"implementations": [0]},
   "tril": {"implementations": [0]},
   "triu": {"implementations": [0]},
-  "vllm_quant_lightning_indexer": {"implementations": [0]},
-  "vllm_quant_lightning_indexer_metadata": {"implementations": [0]}
+  "quant_lightning_indexer_infinilm": {"implementations": [0]},
+  "quant_lightning_indexer_metadata_infinilm": {"implementations": [0]}
 }
